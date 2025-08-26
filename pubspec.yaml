@@ -1,0 +1,47 @@
+name: app_trivia_playsil
+description: "A new Flutter project."
+
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  shared_preferences: ^2.5.3
+  flutter_bloc: ^9.1.1
+  flutter_svg: ^2.0.17
+  animate_do: ^4.2.0
+  url_launcher: ^6.3.1
+  smooth_page_indicator: ^1.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/fonts/
+    - assets/icons/
+    - assets/images/
+    - assets/icons/navigator_icons/
+    - assets/icons/others/
+    - assets/icons/account_icons/
+    - assets/images/buttons/
+    - assets/images/preguntas/
+    - assets/images/home_images/
+
+  fonts:
+    - family: Gilroy
+      fonts:
+        - asset: assets/fonts/gilroy/Gilroy-Regular.ttf
+        - asset: assets/fonts/gilroy/Gilroy-SemiBold.ttf
+        - asset: assets/fonts/gilroy/Gilroy-Bold.otf
