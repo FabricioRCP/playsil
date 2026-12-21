@@ -1,4 +1,0 @@
-#Tue Aug 26 12:07:28 AWST 2025
-base.0=C\:\\1. Project Flutter\\62_App_Trivia_PlaySil\\app_trivia_playsil\\build\\app\\intermediates\\dex\\release\\minifyReleaseWithR8\\classes.dex
-path.0=classes.dex
-renamed.0=classes.dex

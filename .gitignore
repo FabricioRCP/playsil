@@ -40,3 +40,15 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# Archivos generados: solo build/web se versiona porque Vercel publica la web desde ahí
+/build/*
+!/build/web/
+
+# Secretos (no subir)
+.env
+*.jks
+*.keystore
+key.properties
+google-services.json
+lib/firebase_options.dart
