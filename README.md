@@ -4,6 +4,8 @@
 
 **PLAYSIL** es un juego de trivia educativo sobre la provincia de **San Ignacio (Cajamarca, Perú)**. Tiene preguntas de geografía, historia, cultura, gastronomía, economía y festividades. Cada pregunta trae una imagen y una explicación de la respuesta. Las partidas se juegan con vidas, monedas y poderes. Es parte del mismo proyecto que [SILFY](https://github.com/FabricioRCP/SILFY---APP-SAN-IGNACIO).
 
+> 📅 **Hecha en agosto de 2025**, programada a mano. Era una época en que la IA recién empezaba a ser una herramienta útil (2023-2025) y el *vibe coding* todavía no era una forma común de programar. Todo el código lo escribí yo mientras aprendía Flutter.
+
 **Juega en la web:** https://playsil.vercel.app
 
 ## Funciones
@@ -19,7 +21,9 @@
 
 ## Capturas
 
-Puedes ver el juego funcionando en https://playsil.vercel.app.
+| Inicio | Pregunta | Tienda |
+|---|---|---|
+| <img src="docs/capturas/playsil-1.png" width="240" alt="Inicio"> | <img src="docs/capturas/playsil-2.png" width="240" alt="Pregunta"> | <img src="docs/capturas/playsil-3.png" width="240" alt="Tienda"> |
 
 ## Tecnologías
 
